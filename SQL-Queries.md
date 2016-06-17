@@ -20,6 +20,26 @@ s.quadrant_id=q.quadrant_id
 AND 
 q.sector_id = r.sector_id
 
+## createFleets()
+SELECT system_x, 
+system_y, 
+system_z, 
+quadrant_x, 
+quadrant_y, 
+fleet_id, 
+fleet_name,
+f.faction_id, 
+fleet_image
+
+FROM wcrs_system s, 
+wcrs_quadrant q, 
+wcrs_fleet f
+
+WHERE
+s.quadrant_id=q.quadrant_id
+AND
+s.system_id = f.system_id
+
 ## createJumps()
 SELECT
 s1.system_x, 
