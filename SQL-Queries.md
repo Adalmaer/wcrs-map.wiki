@@ -1,4 +1,4 @@
-Create Jump Coordinates
+## Create Jump Coordinates
 
 SELECT
 s1.system_x, 
