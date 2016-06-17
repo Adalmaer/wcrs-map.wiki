@@ -1,5 +1,26 @@
-## Create Jump Coordinates
+## createSystems()
+SELECT 
+system_id, 
+system_name, 
+system_x, 
+system_y, 
+system_z, 
+faction_id, 
+q.quadrant_id, 
+quadrant_x, 
+quadrant_y, r.sector_id, 
+r.sector_name
 
+FROM wcrs_system s, 
+wcrs_quadrant q, 
+wcrs_sector r
+
+WHERE
+s.quadrant_id=q.quadrant_id
+AND 
+q.sector_id = r.sector_id
+
+## createJumps()
 SELECT
 s1.system_x, 
 s1.system_y, 
