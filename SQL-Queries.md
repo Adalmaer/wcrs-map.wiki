@@ -1,24 +1,24 @@
 ## createSystems()/createSidebar()
-SELECT 
-system_id, 
-system_name, 
-system_x, 
-system_y, 
-system_z, 
-faction_id, 
-q.quadrant_id, 
-quadrant_x, 
-quadrant_y, r.sector_id, 
-r.sector_name
+`SELECT `
+`system_id, `
+`system_name, `
+`system_x, `
+`system_y, `
+`system_z, `
+`faction_id, `
+`q.quadrant_id, `
+`quadrant_x, `
+`quadrant_y, r.sector_id, `
+`r.sector_name`
 
-FROM wcrs_system s, 
-wcrs_quadrant q, 
-wcrs_sector r
+`FROM wcrs_system s, `
+`wcrs_quadrant q, `
+`wcrs_sector r`
 
-WHERE
-s.quadrant_id=q.quadrant_id
-AND 
-q.sector_id = r.sector_id
+`WHERE`
+`s.quadrant_id=q.quadrant_id`
+`AND `
+`q.sector_id = r.sector_id`
 
 ## createFleets()
 SELECT system_x, 
