@@ -102,3 +102,51 @@ function createSystems_2() {
     systemGroup.add(mesh);
 }
 ```
+
+
+## Vollständig mit einzelnen Sphären
+
+```
+function createSystems_3() {
+    var group = new THREE.Object3D(); //create an empty container
+
+    // Uses sphere geometry
+    var radius = 50;
+    var segments = 24;
+    var rings = segments;
+    // create the sphere's material
+    var sphereMaterial = new THREE.MeshLambertMaterial({
+        color: 0xCC0000
+    });
+
+    // Create system spheres
+    for (i = 0; i < systemList.systems.length; i++) {
+        // create a new mesh with
+        // sphere geometry - we will cover
+        // the sphereMaterial next!
+        var sphere = new THREE.Mesh(
+
+            new THREE.SphereGeometry(
+                radius,
+                segments,
+                rings),
+
+            sphereMaterial);
+
+       var pX = (parseInt(systemList.systems[i].systemX) + parseInt(systemList.systems[i].quadrantX-1)*30) * 50;
+        var pZ = (parseInt(systemList.systems[i].systemY) + parseInt(systemList.systems[i].quadrantY-1)*30) * 50;
+        var pY = 0;
+
+        sphere.position.x = pX;
+        sphere.position.z = pZ;
+        sphere.position.y = pY;
+
+        // add the sphere to the scene
+        systemGroup.add(sphere);
+
+        var label = makeTextSprite(systemList.systems[i].systemName, pX, pY + 75, pZ,{spritescale:200});
+        systemGroup.add(label);
+    }
+    //scene.add(group);
+}
+```
