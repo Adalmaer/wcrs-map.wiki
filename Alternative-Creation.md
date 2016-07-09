@@ -1,13 +1,10 @@
-`
-function createSystems_1() {
+`function createSystems_1() {
     // create the particle variables
     var particles = new THREE.Geometry();
     // instantiate a loader
     var loader = new THREE.TextureLoader();
-
     //allow cross origin loading
     loader.crossOrigin = '';
-
     // Load Texture
     var particleTexture = loader.load("http://threejs.org/examples/textures/sprites/ball.png");
     /*var pMaterial = new THREE.PointsMaterial({
