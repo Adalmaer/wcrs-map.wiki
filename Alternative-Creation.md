@@ -1,4 +1,7 @@
-# Variante 1 
+# Varianten zum Erzeugen von Systemen
+
+## Points mit Sprites
+ 
 ```
 function createSystems_1() {
 
@@ -45,11 +48,12 @@ function createSystems_1() {
 
     // add it to the scene
     systemGroup.add(particleSystem);
-}```
+}
+```
 
-
-# Variante 2
-```function createSystems_2() {
+## Merged Meshes
+```
+function createSystems_2() {
    
     var total = new THREE.Geometry();
 
@@ -96,4 +100,5 @@ function createSystems_1() {
         color: 0xCC0000
     }))
     systemGroup.add(mesh);
-}```
+}
+```
