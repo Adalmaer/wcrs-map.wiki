@@ -48,10 +48,8 @@
 
 
 # Merged Meshes
-`function createSystems_2() {`
-   
+`function createSystems_2() {'
     `var total = new THREE.Geometry();`
-
     `// Uses sphere geometry`
     `var radius = 50;`
     `var segments = 24;`
@@ -94,5 +92,5 @@
     `var mesh = new THREE.Mesh(total, new THREE.MeshLambertMaterial({`
         `color: 0xCC0000`
     `}))`
-    `systemGroup.add(mesh);`
-`}`
+    `systemGroup.add(mesh);
+}`
