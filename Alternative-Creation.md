@@ -47,6 +47,7 @@ function createSystems_1() {
     systemGroup.add(particleSystem);
 }```
 
+
 # Variante 2
 ```function createSystems_2() {
    
