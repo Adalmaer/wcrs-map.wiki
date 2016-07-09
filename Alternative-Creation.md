@@ -1,9 +1,7 @@
 `
 function createSystems_1() {
-
     // create the particle variables
     var particles = new THREE.Geometry();
-
     // instantiate a loader
     var loader = new THREE.TextureLoader();
 
