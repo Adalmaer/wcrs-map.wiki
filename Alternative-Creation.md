@@ -1,3 +1,4 @@
+# Variante 1 
 ```
 function createSystems_1() {
 
@@ -46,8 +47,8 @@ function createSystems_1() {
     systemGroup.add(particleSystem);
 }```
 
-```
-function createSystems_2() {
+# Variante 2
+```function createSystems_2() {
    
     var total = new THREE.Geometry();
 
