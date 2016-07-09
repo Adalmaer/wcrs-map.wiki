@@ -46,6 +46,7 @@ function createSystems_1() {
     systemGroup.add(particleSystem);
 }```
 
+```
 function createSystems_2() {
    
     var total = new THREE.Geometry();
@@ -93,4 +94,4 @@ function createSystems_2() {
         color: 0xCC0000
     }))
     systemGroup.add(mesh);
-}
+}```
